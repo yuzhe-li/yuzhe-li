@@ -31,23 +31,4 @@ imaging data analysis.
 
 Accepted for publication in Nature Communications.
 
-## Research Funding
 
-Principal Investigator, JSPS KAKENHI (2026–2029)
-
-Investigation of Bayesian Computation Across Cortical
-Layers: Insights from Multilayer Neural Recordings
-and Deep Neural Networks.
-
-## Teaching
-
-- [Machine Learning](https://github.com/yuzhe-li/PBL2024_exercise)
-- [Bayesian Inference in Neuroscience](https://github.com/yuzhe-li/Bayesian_neuroscience_minicourse)
-
-## Technical Skills
-
-Python | PyTorch | TensorFlow | MATLAB | C++ | R
-
-## Academic Profile
-
-[ORCID](https://orcid.org/0000-0002-6282-1600)
