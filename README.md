@@ -1,6 +1,5 @@
 # Yuzhe Li, PhD
 
-Assistant Professor at Nara Institute of Science and Technology (NAIST)
 
 I am a computational neuroscientist and machine learning
 researcher interested in how biological and artificial
